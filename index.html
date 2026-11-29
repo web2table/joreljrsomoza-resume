@@ -1,147 +1,309 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f7fa">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a1019">
+<meta name="description" content="Jorel Somoza — Virtual Assistant specializing in Business Systems & Automation, SaaS founder and developer.">
 <link rel="icon" type="image/jpeg" href="jrlogo.jpg">
 <link rel="apple-touch-icon" href="jrlogo.jpg">
-<meta name="description" content="Jorel Somoza — Virtual Assistant specializing in Business Systems & Automation.">
-<title>Jorel Somoza | Business Systems & Automation VA</title>
+<title>Jorel Somoza — Business Systems & Automation</title>
 <style>
-:root{color-scheme:dark;--bg:#090f18;--surface:#101a28;--surface-2:#142235;--surface-3:#1a2b40;--text:#f4f7fb;--muted:#a8b6c8;--subtle:#74869d;--line:rgba(183,203,226,.14);--accent:#9fc4ed;--accent-strong:#c5ddf7;--max:1160px;--radius:22px;--shadow:0 24px 70px rgba(0,0,0,.24)}
+:root{
+  color-scheme:dark;
+  --bg:#0a1019;--bg-soft:#0e1723;--panel:#111e2d;--panel-raised:#16263a;
+  --ink:#f4f7fb;--muted:#aab8c9;--dim:#71839a;--line:rgba(177,199,224,.15);
+  --blue:#9fc7f2;--blue-bright:#c8e0fb;--white:#fff;--max:1180px;
+  --radius:18px;--shadow:0 24px 70px rgba(0,0,0,.28);
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{margin:0;background:radial-gradient(ellipse at 82% 4%,rgba(53,91,133,.19),transparent 34%),radial-gradient(ellipse at 5% 35%,rgba(38,65,96,.13),transparent 28%),var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none;transition:color .2s ease,border-color .2s ease,background .2s ease,transform .2s ease}
-a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:5px}
-.wrap{width:min(var(--max),calc(100% - 56px));margin-inline:auto}
-header{height:78px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:rgba(9,15,24,.82);position:sticky;top:0;z-index:20;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:28px}
-.brand{display:flex;align-items:center;flex-shrink:0}
-.brand img{display:block;width:auto;height:48px;max-width:190px;object-fit:contain}
-nav{display:flex;align-items:center;gap:30px;color:var(--muted);font-size:13px;font-weight:650;letter-spacing:.015em}
-nav a{padding:9px 0;position:relative}
-nav a:after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;background:var(--accent);transition:right .2s ease}
-nav a:hover{color:var(--text)}nav a:hover:after{right:0}
-.hero{padding:116px 0 104px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);gap:clamp(42px,7vw,94px);align-items:center}
-.eyebrow{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:10px}
-.eyebrow:before{content:"";width:22px;height:1px;background:currentColor;opacity:.8}
-h1{font-size:clamp(49px,6.5vw,82px);line-height:.99;letter-spacing:-.075em;font-weight:760;margin:24px 0 25px;max-width:760px}
-h1 span{color:var(--accent)}
-.lead{font-size:clamp(17px,1.7vw,19px);line-height:1.8;color:var(--muted);max-width:650px}
-.actions{display:flex;gap:13px;margin-top:34px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 21px;border-radius:9px;background:var(--accent-strong);color:#102033;font-size:13px;font-weight:800;letter-spacing:.01em;border:1px solid var(--accent-strong);box-shadow:0 8px 24px rgba(120,164,211,.13)}
-.btn:hover{background:#fff;border-color:#fff;transform:translateY(-2px)}
-.btn.secondary{background:transparent;border:1px solid rgba(190,211,235,.28);color:var(--text);box-shadow:none}
-.btn.secondary:hover{background:rgba(159,196,237,.09);border-color:var(--accent);color:var(--accent-strong)}
-.visual{background:linear-gradient(145deg,rgba(27,47,70,.96),rgba(15,25,39,.98));border:1px solid rgba(181,207,237,.16);border-radius:26px;min-height:390px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;box-shadow:var(--shadow)}
-.visual:before{content:"";position:absolute;width:270px;height:270px;border:1px solid rgba(169,201,236,.1);border-radius:50%;right:-125px;top:-130px;pointer-events:none}
-.visual:after{content:none;display:none}
-.monogram{font-size:112px;font-weight:800;letter-spacing:-.1em;color:var(--accent);line-height:1;z-index:1}
-.visual-note{z-index:1;font-size:13px;color:#aabbd0;max-width:230px;letter-spacing:.02em}
-.visual-tag{z-index:1;align-self:flex-start;background:rgba(159,196,237,.12);border:1px solid rgba(159,196,237,.2);color:#e4effb;padding:8px 13px;border-radius:7px;font-size:11px;font-weight:750;letter-spacing:.04em}
-.profile-visual{align-items:center;gap:19px}
-.profile-photo{position:relative;z-index:1;display:block;width:min(100%,310px);height:auto;max-height:none;object-fit:contain;object-position:center;border-radius:18px;border:1px solid rgba(255,255,255,.18);box-shadow:0 20px 55px rgba(0,0,0,.38)}
-.profile-visual .visual-note{text-align:center;max-width:none;margin:0}
-.profile-visual .visual-tag{align-self:center}
-section{padding:92px 0;border-top:1px solid var(--line)}
-.section-head{display:flex;justify-content:space-between;gap:34px;align-items:end;margin-bottom:38px}
-.section-head h2{font-size:clamp(34px,4.2vw,49px);letter-spacing:-.065em;line-height:1.08;font-weight:730;margin:13px 0 0}
-.section-head p{max-width:440px;color:var(--muted);margin:0;font-size:15px;line-height:1.8}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.service,.project,.experience,.edu{background:linear-gradient(145deg,rgba(20,34,53,.96),rgba(14,24,38,.96));border:1px solid var(--line);border-radius:var(--radius);padding:29px;box-shadow:0 10px 35px rgba(0,0,0,.1);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
-.service:hover,.project:hover{transform:translateY(-4px);border-color:rgba(159,196,237,.32);box-shadow:0 20px 48px rgba(0,0,0,.2)}
-.number{font-size:11px;color:var(--accent);font-weight:800;letter-spacing:.14em}
-.service h3,.project h3{font-size:22px;letter-spacing:-.045em;line-height:1.25;margin:14px 0 10px}
-.service p,.project p,.experience p,.edu p{color:var(--muted);margin:0;font-size:14px;line-height:1.8}
-.pill-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
-.pill{font-size:11px;padding:6px 10px;border-radius:6px;background:rgba(159,196,237,.08);border:1px solid rgba(159,196,237,.11);color:#c9d9eb;font-weight:600;letter-spacing:.01em}
-.stack{display:flex;gap:10px;flex-wrap:wrap}
-.stack span{padding:10px 14px;border:1px solid var(--line);background:rgba(20,34,53,.72);border-radius:8px;font-size:13px;color:#d2deeb}
-.timeline{display:grid;grid-template-columns:minmax(190px,1fr) minmax(0,2fr);gap:46px}
-.role{font-size:25px;letter-spacing:-.045em;line-height:1.2;margin:0 0 7px}
-.company{color:var(--accent);font-weight:750;font-size:14px}
-.meta{color:var(--subtle);font-size:12px;margin-top:5px}
-.experience ul{padding-left:19px;color:var(--muted);margin:15px 0 0;font-size:14px}
-.experience li{padding:5px 0 5px 3px}
-.project{min-height:260px;display:flex;flex-direction:column;justify-content:space-between}
-.project small{color:var(--accent);font-size:10px;font-weight:850;letter-spacing:.15em;text-transform:uppercase}
-.project-link{display:inline-flex;align-self:flex-start;margin-top:22px;color:var(--accent-strong);font-size:12px;font-weight:800;letter-spacing:.015em;border-bottom:1px solid rgba(159,196,237,.55);padding-bottom:5px}
-.project-link:hover{color:#fff;border-color:#fff;transform:translateX(3px)}
-.edu{display:flex;justify-content:space-between;align-items:center;gap:24px}
-.edu strong{font-size:18px;letter-spacing:-.025em}
-.contact{background:linear-gradient(120deg,#1a304a,#142337 65%,#101c2b);border:1px solid rgba(159,196,237,.18);color:var(--text);border-radius:26px;padding:clamp(30px,5vw,54px);display:flex;align-items:center;justify-content:space-between;gap:30px;box-shadow:var(--shadow)}
-.contact h2{font-size:clamp(34px,4.2vw,49px);line-height:1.08;letter-spacing:-.065em;margin:14px 0}
-.contact p{color:#c1cede;max-width:470px;font-size:14px;line-height:1.8}
-.contact .btn{background:var(--accent-strong);color:#102033;flex-shrink:0}
-#contact .wrap>p{color:var(--muted)!important}
-#contact .wrap>div>div>a{transition:color .2s ease}
-#contact .wrap>div>div>a:hover{color:var(--accent-strong)}
-footer{padding:32px 0;color:var(--subtle);font-size:12px}
-.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}
-.foot strong{color:#dbe6f2;font-size:13px}
-@media(max-width:760px){
-.wrap{width:min(100% - 36px,var(--max))}
-header{height:68px}
-nav{gap:15px;font-size:11px}
-.hero{grid-template-columns:1fr;gap:38px;padding:76px 0 70px}
-.hero>div:first-child{max-width:680px}
-.visual{min-height:300px}
-.profile-photo{width:min(100%,270px);height:auto}
-.monogram{font-size:88px}
-section{padding:70px 0}
-.grid{grid-template-columns:1fr}
-.section-head{display:block;margin-bottom:27px}
-.section-head p{margin-top:16px}
-.timeline{display:block}
-.timeline>div:first-child{margin-bottom:24px}
-.edu,.contact{display:block}
-.contact{padding:32px}
-.contact .btn{margin-top:12px}
-.foot{display:block}
-.foot span{display:block;margin-top:8px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 78% 8%,rgba(53,100,153,.18),transparent 30%),radial-gradient(ellipse at 5% 50%,rgba(36,66,103,.13),transparent 34%)}
+a{color:inherit;text-decoration:none;transition:color .2s ease,background .2s ease,border-color .2s ease,transform .2s ease}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+img{max-width:100%}
+.wrap{width:min(var(--max),calc(100% - 56px));margin:0 auto}
+.site-header{height:78px;position:sticky;top:0;z-index:50;background:rgba(10,16,25,.86);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.brand img{display:block;width:auto;height:46px;max-width:190px;object-fit:contain}
+.nav-links{display:flex;align-items:center;gap:30px;color:var(--muted);font-size:13px;font-weight:650}
+.nav-links a{padding:10px 0;position:relative}
+.nav-links a:after{content:"";position:absolute;bottom:3px;left:0;width:0;height:1px;background:var(--blue);transition:width .2s}
+.nav-links a:hover{color:var(--ink)}.nav-links a:hover:after{width:100%}
+.nav-cta{border:1px solid rgba(159,199,242,.42);border-radius:6px;padding:9px 14px!important;color:var(--blue-bright)}
+.nav-cta:after{display:none}
+.hero{padding:105px 0 92px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(320px,.8fr);gap:clamp(44px,7vw,100px);align-items:center}
+.kicker{display:flex;align-items:center;gap:11px;color:var(--blue);font-size:11px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+.kicker:before{content:"";width:28px;height:1px;background:var(--blue)}
+.hero h1{font-size:clamp(48px,6.4vw,79px);line-height:1.01;letter-spacing:-.075em;font-weight:760;margin:24px 0 24px;max-width:800px}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero-copy{max-width:660px;color:var(--muted);font-size:18px;line-height:1.85;margin:0}
+.role-line{margin-top:22px;color:#d8e4f1;font-size:13px;font-weight:700;letter-spacing:.035em}
+.role-line span{color:var(--dim);font-weight:500;padding:0 7px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 19px;border-radius:6px;background:var(--blue-bright);color:#101b29;font-size:13px;font-weight:800;border:1px solid var(--blue-bright)}
+.button:hover{background:#fff;border-color:#fff;transform:translateY(-2px)}
+.button-ghost{background:transparent;color:var(--ink);border-color:rgba(186,207,231,.28)}
+.button-ghost:hover{background:rgba(159,199,242,.09);border-color:var(--blue);color:var(--blue-bright)}
+.hero-visual{position:relative;max-width:420px;width:100%;justify-self:end}
+.photo-frame{position:relative;padding:16px;border:1px solid rgba(159,199,242,.24);background:linear-gradient(145deg,#1b3048,#101b2a);border-radius:16px;box-shadow:var(--shadow)}
+.photo-frame:before{content:"";position:absolute;inset:8px;border:1px solid rgba(255,255,255,.06);border-radius:10px;pointer-events:none}
+.profile-photo{display:block;width:100%;height:auto;max-height:none;object-fit:contain;position:relative;border-radius:9px}
+.photo-caption{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 5px 2px;color:#d9e6f4;font-size:11px;font-weight:750;letter-spacing:.09em;text-transform:uppercase}
+.photo-caption span:last-child{color:var(--blue)}
+.floating-note{position:absolute;left:-54px;bottom:50px;padding:15px 18px;background:#17283c;border:1px solid rgba(159,199,242,.24);border-radius:9px;box-shadow:var(--shadow);max-width:210px}
+.floating-note small{display:block;color:var(--blue);font-size:9px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}
+.floating-note strong{display:block;margin-top:5px;font-size:14px;line-height:1.35}
+.section{padding:88px 0;border-top:1px solid var(--line)}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:36px}
+.section-label{color:var(--blue);font-size:10px;font-weight:850;letter-spacing:.2em;text-transform:uppercase}
+.section-heading h2{font-size:clamp(34px,4.2vw,49px);line-height:1.08;letter-spacing:-.065em;margin:12px 0 0;font-weight:730}
+.section-heading>p{max-width:455px;color:var(--muted);font-size:14px;line-height:1.85;margin:0}
+.service-grid,.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.service-card{padding:27px 28px;background:linear-gradient(145deg,rgba(20,35,53,.96),rgba(14,24,37,.96));border:1px solid var(--line);border-radius:var(--radius)}
+.card-index{color:var(--blue);font-size:10px;font-weight:850;letter-spacing:.16em}
+.service-card h3{font-size:20px;letter-spacing:-.04em;margin:13px 0 8px}
+.service-card p,.project-card p,.experience-content p,.ai-copy{font-size:14px;line-height:1.85;color:var(--muted);margin:0}
+.tag-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.tag{display:inline-flex;padding:5px 9px;border:1px solid rgba(159,199,242,.14);background:rgba(159,199,242,.06);border-radius:4px;color:#cbd9e8;font-size:10px;font-weight:650;letter-spacing:.025em}
+.experience-list{display:grid;gap:16px}
+.experience-card{display:grid;grid-template-columns:minmax(200px,.78fr) minmax(0,1.7fr);gap:42px;padding:30px;background:linear-gradient(145deg,rgba(20,35,53,.96),rgba(14,24,37,.96));border:1px solid var(--line);border-radius:var(--radius)}
+.experience-title{font-size:23px;line-height:1.2;letter-spacing:-.045em;margin:0 0 7px}
+.experience-company{color:var(--blue);font-size:14px;font-weight:800}
+.experience-meta{font-size:11px;color:var(--dim);margin-top:5px}
+.experience-content ul{margin:14px 0 0;padding-left:19px;color:var(--muted);font-size:13px;line-height:1.8}
+.experience-content li{padding:3px 0 3px 3px}
+.project-card{display:flex;flex-direction:column;min-height:300px;padding:28px;background:linear-gradient(150deg,#15263a,#101a29 72%);border:1px solid var(--line);border-radius:var(--radius);position:relative;overflow:hidden;transition:transform .22s,border-color .22s,box-shadow .22s}
+.project-card:before{content:"";position:absolute;top:-75px;right:-75px;width:190px;height:190px;border:1px solid rgba(159,199,242,.09);border-radius:50%;box-shadow:0 0 0 22px rgba(159,199,242,.025),0 0 0 44px rgba(159,199,242,.018);pointer-events:none}
+.project-card:hover{transform:translateY(-5px);border-color:rgba(159,199,242,.38);box-shadow:0 20px 50px rgba(0,0,0,.22)}
+.project-type{color:var(--blue);font-size:9px;font-weight:850;letter-spacing:.17em;text-transform:uppercase;position:relative}
+.project-card h3{font-size:26px;letter-spacing:-.055em;margin:13px 0 10px;position:relative}
+.project-card p{position:relative;max-width:560px}
+.project-card .tag-list{margin-top:22px}
+.project-link{display:inline-flex;align-items:center;gap:9px;align-self:flex-start;margin-top:auto;padding-top:26px;color:var(--blue-bright);font-size:12px;font-weight:800;letter-spacing:.035em;position:relative}
+.project-link span{transition:transform .2s}.project-link:hover{color:#fff}.project-link:hover span{transform:translate(3px,-3px)}
+.capability-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start}
+.capability-intro{color:var(--muted);font-size:14px;line-height:1.9;max-width:380px}
+.capability-cloud{display:flex;flex-wrap:wrap;gap:10px}
+.capability-cloud span{padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:5px;color:#d8e3ef;font-size:12px;font-weight:600}
+.ai-panel{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding:28px 30px;background:linear-gradient(110deg,#14263a,#101b2a);border:1px solid var(--line);border-radius:var(--radius)}
+.ai-panel h3{font-size:21px;letter-spacing:-.04em;margin:0 0 8px}
+.ai-tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.ai-tools span{padding:9px 12px;border:1px solid rgba(159,199,242,.2);background:rgba(159,199,242,.07);border-radius:5px;color:var(--blue-bright);font-size:11px;font-weight:750}
+.education-card{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:25px 28px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius)}
+.education-card strong{font-size:17px;letter-spacing:-.025em}
+.education-card p{margin:5px 0 0;color:var(--muted);font-size:13px}
+.education-mark{color:var(--blue);font-size:10px;font-weight:850;letter-spacing:.15em}
+.contact-panel{display:flex;justify-content:space-between;align-items:center;gap:35px;padding:clamp(30px,5vw,55px);background:linear-gradient(115deg,#1b3551,#14263a 65%,#101c2a);border:1px solid rgba(159,199,242,.23);border-radius:20px;box-shadow:var(--shadow)}
+.contact-panel h2{font-size:clamp(34px,4.2vw,49px);line-height:1.08;letter-spacing:-.065em;margin:13px 0}
+.contact-panel p{max-width:490px;color:#c4d2e1;font-size:14px;line-height:1.85;margin:0}
+.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:15px;flex-shrink:0}
+.contact-email{font-size:12px;color:#d9e6f3;border-bottom:1px solid rgba(200,224,251,.4);padding-bottom:4px}
+.social-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:19px}
+.social-links a{font-size:12px;font-weight:750;color:#c6d7e9}
+.social-links a:hover{color:var(--blue)}
+footer{padding:28px 0;color:var(--dim);font-size:11px}
+.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.footer-row strong{color:#dce7f3;font-size:12px}
+@media(max-width:850px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(260px,.8fr);gap:35px;padding:82px 0 76px}
+  .floating-note{left:-25px}
+  .experience-card{gap:25px}
+  .capability-layout{gap:30px}
 }
-@media(max-width:420px){
-.wrap{width:calc(100% - 30px)}
-nav{gap:10px}
-nav a{font-size:10px}
-.brand img{height:38px;max-width:125px}
-h1{font-size:clamp(43px,13vw,58px)}
-.visual{padding:23px}
-.service,.project,.experience,.edu{padding:23px}
+@media(max-width:680px){
+  .wrap{width:min(100% - 34px,var(--max))}
+  .site-header{height:68px}
+  .brand img{height:40px;max-width:145px}
+  .nav{gap:12px}
+  .nav-links{gap:13px;font-size:10px}
+  .nav-links a:nth-child(2){display:none}
+  .nav-cta{padding:7px 9px!important}
+  .hero{grid-template-columns:1fr;padding:70px 0 65px;gap:46px}
+  .hero h1{font-size:clamp(46px,11vw,68px)}
+  .hero-copy{font-size:16px}
+  .hero-visual{width:min(100%,390px);justify-self:center}
+  .floating-note{left:-12px;bottom:35px}
+  .section{padding:68px 0}
+  .section-heading{display:block;margin-bottom:27px}
+  .section-heading>p{margin-top:15px}
+  .service-grid,.project-grid{grid-template-columns:1fr}
+  .experience-card{grid-template-columns:1fr;gap:20px;padding:24px}
+  .capability-layout{grid-template-columns:1fr;gap:22px}
+  .ai-panel{grid-template-columns:1fr;gap:20px}
+  .ai-tools{justify-content:flex-start}
+  .education-card{align-items:flex-start}
+  .contact-panel{display:block;padding:30px}
+  .contact-actions{margin-top:24px}
+  .footer-row{display:block}
+  .footer-row span{display:block;margin-top:7px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+@media(max-width:390px){
+  .wrap{width:calc(100% - 28px)}
+  .nav-links{gap:9px}
+  .nav-links a{font-size:9px}
+  .nav-links a:nth-child(3){display:none}
+  .hero h1{font-size:44px}
+  .photo-frame{padding:11px}
+  .floating-note{max-width:175px;padding:11px 13px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{transition:none!important;animation:none!important}
+}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#top" aria-label="Jorel Somoza home"><img src="jrlogo.jpg" alt="Jorel Somoza logo"></a><nav aria-label="Main navigation"><a href="#services">Services</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Jorel Somoza — home"><img src="jrlogo.jpg" alt="Jorel Somoza logo"></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#services">What I do</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's talk</a>
+    </nav>
+  </div>
+</header>
 <main id="top">
-<div class="wrap hero">
-<div><div class="eyebrow">Specialized Virtual Assistance</div><h1>Virtual Assistant<br><span>Business Systems</span><br>& Automation.</h1><p class="lead">I help businesses streamline operations through practical systems, connected tools, and thoughtful automation—making everyday work more organized and efficient.</p><div class="actions"><a class="btn" href="#contact">Let's work together</a><a class="btn secondary" href="#projects">Explore my projects</a></div></div>
-<div class="visual profile-visual"><span class="visual-tag">Systems-minded. Solution-focused.</span><img class="profile-photo" src="joreljrsomoza.png" alt="Jorel Somoza, Virtual Assistant specializing in Business Systems and Automation"><p class="visual-note">Business workflows · Systems support · Automation</p></div>
-</div>
-<section id="services"><div class="wrap"><div class="section-head"><div><div class="eyebrow">What I do</div><h2>Focused support for<br>business operations.</h2></div><p>I focus on business systems and automation—not general administrative VA work.</p></div>
-<div class="grid">
-<article class="service"><span class="number">01 / SYSTEMS</span><h3>Business Systems Support</h3><p>Help organize and maintain the digital systems businesses rely on to manage day-to-day operations.</p><div class="pill-list"><span class="pill">System administration</span><span class="pill">Operational workflows</span><span class="pill">Data organization</span></div></article>
-<article class="service"><span class="number">02 / AUTOMATION</span><h3>Workflow Automation</h3><p>Identify repetitive processes and connect tools to reduce manual work and improve consistency.</p><div class="pill-list"><span class="pill">Process improvement</span><span class="pill">Tool integrations</span><span class="pill">Notifications</span></div></article>
-<article class="service"><span class="number">03 / OPERATIONS</span><h3>Business Operations Systems</h3><p>Support digital workflows for food businesses, including ordering, delivery coordination, branch operations, and customer processes.</p><div class="pill-list"><span class="pill">Order workflows</span><span class="pill">Delivery management</span><span class="pill">Customer systems</span></div></article>
-<article class="service"><span class="number">04 / EVENTS</span><h3>Event & Ticketing Systems</h3><p>Support event workflows from online booking and attendee registration to digital tickets and attendance tracking.</p><div class="pill-list"><span class="pill">Ticketing workflows</span><span class="pill">QR ticketing</span><span class="pill">Event management</span></div></article>
-</div></div></section>
-<section id="experience"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Professional background</div><h2>Experience built on<br>solving technical problems.</h2></div><p>My enterprise IT experience strengthens the way I approach systems, troubleshooting, service operations, and reliability.</p></div>
-<div class="experience timeline" style="margin-bottom:16px"><div><h3 class="role">Founder, CEO & Developer</h3><div class="company">Web2Table</div><div class="meta">Founder-led SaaS product</div></div><div><p>Founded and developed Web2Table, a restaurant self-ordering platform SaaS designed to help restaurants manage digital ordering and connected operational workflows.</p><ul><li>Lead the product's direction, system architecture, and hands-on development.</li><li>Build features for digital menus, customer ordering, branch operations, delivery workflows, and payment integrations.</li><li>Developed the customer support ticketing system to help manage and track support requests.</li><li>Built the system administrator dashboard for overseeing and managing Web2Table’s overall platform operations.</li><li>Improve platform usability and connect tools and processes that support restaurant operations.</li><li>Oversee ongoing technical development and product improvements.</li></ul><div class="pill-list"><span class="pill">SaaS Product Development</span><span class="pill">System Architecture</span><span class="pill">Restaurant Workflows</span><span class="pill">Payment Integrations</span></div></div></div>
-<div class="experience timeline"><div><h3 class="role">Network Engineer</h3><div class="company">Accenture Inc.</div><div class="meta">Currently employed</div></div><div><p>Responsible for monitoring, troubleshooting, configuring, and supporting enterprise network and cloud platforms, including technical changes, deployments, and incident resolution.</p><ul><li>Monitor and troubleshoot enterprise technology platforms.</li><li>Perform configurations, changes, and deployments.</li><li>Investigate and resolve technical incidents.</li><li>Work across networking, secure access, cloud, service management, and monitoring environments.</li></ul><div class="pill-list"><span class="pill">Versa SD-WAN</span><span class="pill">F5 BIG-IP</span><span class="pill">Ivanti Secure</span><span class="pill">Microsoft Azure</span><span class="pill">ServiceNow</span><span class="pill">Extreme Networks AP</span><span class="pill">SolarWinds</span></div></div></div>
-</div></section>
-<section id="projects"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Practical systems.<br>Real-world workflows.</h2></div><p>Independent projects that demonstrate my experience designing and building business-focused systems.</p></div>
-<div class="grid">
-<article class="project"><div><small>Restaurant self-ordering SaaS</small><h3>Web2Table</h3><p>A SaaS self-ordering platform for restaurants, helping businesses manage digital menus, customer orders, branch operations, delivery workflows, payments, and day-to-day restaurant operations.</p></div><div class="pill-list"><span class="pill">Ordering</span><span class="pill">Operations</span><span class="pill">Integrations</span></div><a class="project-link" href="https://web2table.web2table.io" target="_blank" rel="noopener noreferrer">Visit live platform ↗</a></article>
-<article class="project"><div><small>Events & ticketing</small><h3>Artist Playground</h3><p>Designed and developed the Artist Playground website and its event and ticketing system, bringing together production information, online booking, attendee registration, digital QR tickets, payment integration, event management, and ticket scanning.</p></div><div class="pill-list"><span class="pill">Ticketing</span><span class="pill">QR validation</span><span class="pill">Event workflows</span></div><a class="project-link" href="https://artplayg.com" target="_blank" rel="noopener noreferrer">Visit live platform ↗</a></article>
-<article class="project"><div><small>NFC-enabled digital identity</small><h3>Digital Business Card</h3><p>Designed and built a digital business card that makes professional contact sharing easier through NFC-enabled tools, giving people a simple way to access contact details and social profiles.</p></div><div class="pill-list"><span class="pill">NFC technology</span><span class="pill">Digital identity</span><span class="pill">Contact sharing</span></div><a class="project-link" href="https://angelicamaesantos.web2table.io/" target="_blank" rel="noopener noreferrer">Visit live digital business card ↗</a></article>
-</div></div></section>
-<section id="skills"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Technical toolkit</div><h2>Tools & capabilities.</h2></div><p>A combination of business systems experience, enterprise IT exposure, and hands-on development work.</p></div><div class="stack"><span>Business process design</span><span>Workflow automation</span><span>Systems administration</span><span>Technical troubleshooting</span><span>Network operations</span><span>Cloud platforms</span><span>ServiceNow</span><span>Microsoft Azure</span><span>Database workflows</span><span>API integrations</span><span>QR ticketing</span><span>Operational dashboards</span></div></div></section>
-<section id="ai-development"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Development workflow</div><h2>AI-assisted development.</h2></div><p>I use AI tools as part of my development workflow to accelerate implementation, explore solutions, troubleshoot issues, and improve development efficiency.</p></div><div class="service"><h3>Tools I work with</h3><div class="pill-list"><span class="pill">ChatGPT</span><span class="pill">OpenAI Codex</span><span class="pill">Claude</span></div><p style="margin-top:18px">AI tools support my development process, while I remain responsible for system design decisions, requirements, implementation direction, testing, troubleshooting, and the resulting products.</p></div></div></section>
-<section id="education"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Education</div><h2>Academic foundation.</h2></div></div><div class="edu"><div><strong>Bachelor of Science in Information Technology</strong><p>Pamantasan ng Lungsod ng Valenzuela</p></div><span class="pill">BSIT</span></div></div></section>
-<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow" style="color:#b9c9dc">Let's connect</div><h2>Need help making<br>your systems work better?</h2><p>I'm open to opportunities focused on business systems support and automation.</p></div><a class="btn" href="mailto:somozajoreljr@gmail.com">Contact me</a></div><p style="font-size:12px;color:#aab4c2;margin:14px 4px 0">Email: <a href="mailto:somozajoreljr@gmail.com">somozajoreljr@gmail.com</a></p><div style="display:flex;gap:16px;flex-wrap:wrap;margin:12px 4px 0;font-size:13px;font-weight:650"><a href="https://www.linkedin.com/in/jorel-jr-somoza-a982463a8/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://www.facebook.com/jrxsmz" target="_blank" rel="noopener noreferrer">Facebook ↗</a></div></div></section>
+  <div class="wrap hero">
+    <div class="hero-content">
+      <div class="kicker">Business systems · Digital products · Automation</div>
+      <h1>I build systems that make <em>business</em> work better.</h1>
+      <p class="hero-copy">I help businesses streamline operations through practical systems, connected tools, and thoughtful automation. I also build digital products—from restaurant SaaS platforms to event and ticketing systems.</p>
+      <p class="role-line">Virtual Assistant | Business Systems & Automation <span>·</span> Founder & Developer</p>
+      <div class="hero-actions">
+        <a class="button" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+        <a class="button button-ghost" href="mailto:somozajoreljr@gmail.com">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="photo-frame">
+        <img class="profile-photo" src="joreljrsomoza.png" alt="Portrait of Jorel Somoza">
+        <div class="photo-caption"><span>Jorel Somoza</span><span>Systems-minded. Solution-focused.</span></div>
+      </div>
+      <div class="floating-note"><small>Founder · CEO · Developer</small><strong>Building Web2Table and practical digital solutions.</strong></div>
+    </div>
+  </div>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-heading">
+        <div><div class="section-label">01 / What I do</div><h2>Systems thinking.<br>Practical execution.</h2></div>
+        <p>I focus on specialized business systems work—not general administrative assistance. My work connects technology, workflows, and the people who use them.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><span class="card-index">01 — SYSTEMS</span><h3>Business Systems Support</h3><p>Help organize, maintain, and improve the digital systems businesses rely on to run day-to-day operations.</p><div class="tag-list"><span class="tag">System administration</span><span class="tag">Operational workflows</span><span class="tag">Data organization</span></div></article>
+        <article class="service-card"><span class="card-index">02 — AUTOMATION</span><h3>Workflow Automation</h3><p>Identify repetitive processes and connect tools to reduce manual work, improve consistency, and make workflows easier to manage.</p><div class="tag-list"><span class="tag">Process improvement</span><span class="tag">Tool integrations</span><span class="tag">Notifications</span></div></article>
+        <article class="service-card"><span class="card-index">03 — OPERATIONS</span><h3>Business Operations Systems</h3><p>Support digital workflows for food businesses, including ordering, delivery coordination, branch operations, and customer processes.</p><div class="tag-list"><span class="tag">Order workflows</span><span class="tag">Delivery management</span><span class="tag">Customer systems</span></div></article>
+        <article class="service-card"><span class="card-index">04 — EVENTS</span><h3>Event & Ticketing Systems</h3><p>Build and support event workflows from online booking and attendee registration to digital tickets and attendance tracking.</p><div class="tag-list"><span class="tag">Ticketing workflows</span><span class="tag">QR ticketing</span><span class="tag">Event management</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <div class="section-heading">
+        <div><div class="section-label">02 / Experience</div><h2>Building products.<br>Solving real problems.</h2></div>
+        <p>My experience combines hands-on product development and entrepreneurship with enterprise IT operations and technical troubleshooting.</p>
+      </div>
+      <div class="experience-list">
+        <article class="experience-card">
+          <div><h3 class="experience-title">Founder, CEO & Developer</h3><div class="experience-company">Web2Table</div><div class="experience-meta">Founder-led SaaS product</div></div>
+          <div class="experience-content">
+            <p>Founded and developed Web2Table, a restaurant self-ordering platform SaaS designed to help restaurants manage digital ordering and connected operational workflows.</p>
+            <ul>
+              <li>Lead the product's direction, system architecture, and hands-on development.</li>
+              <li>Build features for digital menus, customer ordering, branch operations, delivery workflows, and payment integrations.</li>
+              <li>Developed the customer support ticketing system to help manage and track support requests.</li>
+              <li>Built the system administrator dashboard for overseeing and managing Web2Table's overall platform operations.</li>
+              <li>Improve platform usability and connect tools and processes that support restaurant operations.</li>
+              <li>Oversee ongoing technical development and product improvements.</li>
+            </ul>
+            <div class="tag-list"><span class="tag">SaaS product development</span><span class="tag">System architecture</span><span class="tag">Restaurant workflows</span><span class="tag">Payment integrations</span></div>
+          </div>
+        </article>
+        <article class="experience-card">
+          <div><h3 class="experience-title">Network Engineer</h3><div class="experience-company">Accenture Inc.</div><div class="experience-meta">Currently employed</div></div>
+          <div class="experience-content">
+            <p>Monitor, troubleshoot, configure, and support enterprise network and cloud platforms, including technical changes, deployments, and incident resolution.</p>
+            <ul>
+              <li>Monitor and troubleshoot enterprise technology platforms.</li>
+              <li>Perform configurations, changes, and deployments.</li>
+              <li>Investigate and resolve technical incidents.</li>
+              <li>Work across networking, secure access, cloud, service management, and monitoring environments.</li>
+            </ul>
+            <div class="tag-list"><span class="tag">Versa SD-WAN</span><span class="tag">F5 BIG-IP</span><span class="tag">Ivanti Secure</span><span class="tag">Microsoft Azure</span><span class="tag">ServiceNow</span><span class="tag">Extreme Networks AP</span><span class="tag">SolarWinds</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section-heading">
+        <div><div class="section-label">03 / Selected work</div><h2>Digital products.<br>Built for real use.</h2></div>
+        <p>A selection of live projects that demonstrate my work across SaaS, business websites, event technology, and NFC-enabled digital identity.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div><div class="project-type">Restaurant self-ordering SaaS</div><h3>Web2Table</h3><p>A SaaS self-ordering platform for restaurants, helping businesses manage digital menus, customer orders, branch operations, delivery workflows, payments, and day-to-day restaurant operations.</p><div class="tag-list"><span class="tag">Ordering</span><span class="tag">Operations</span><span class="tag">Integrations</span><span class="tag">Admin dashboard</span></div></div>
+          <a class="project-link" href="https://web2table.web2table.io" target="_blank" rel="noopener noreferrer">Explore live platform <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card">
+          <div><div class="project-type">Website · Events · Ticketing</div><h3>Artist Playground</h3><p>Designed and developed the Artist Playground website and its event and ticketing system, bringing together production information, online booking, attendee registration, digital QR tickets, payment integration, event management, and ticket scanning.</p><div class="tag-list"><span class="tag">Website development</span><span class="tag">Ticketing</span><span class="tag">QR validation</span><span class="tag">Event workflows</span></div></div>
+          <a class="project-link" href="https://artplayg.com" target="_blank" rel="noopener noreferrer">Visit live website <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card">
+          <div><div class="project-type">NFC-enabled digital identity</div><h3>Digital Business Card</h3><p>Designed and built a digital business card that makes professional contact sharing easier through NFC-enabled tools, giving people a simple way to access contact details and social profiles.</p><div class="tag-list"><span class="tag">NFC technology</span><span class="tag">Digital identity</span><span class="tag">Contact sharing</span></div></div>
+          <a class="project-link" href="https://angelicamaesantos.web2table.io/" target="_blank" rel="noopener noreferrer">View live business card <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="capabilities">
+    <div class="wrap">
+      <div class="section-heading">
+        <div><div class="section-label">04 / Technical toolkit</div><h2>Tools, systems<br>& capabilities.</h2></div>
+      </div>
+      <div class="capability-layout">
+        <p class="capability-intro">A combination of business systems experience, enterprise IT exposure, and hands-on development work. I focus on understanding how the pieces fit together—and making them work reliably.</p>
+        <div class="capability-cloud"><span>Business process design</span><span>Workflow automation</span><span>Systems administration</span><span>Technical troubleshooting</span><span>Network operations</span><span>Cloud platforms</span><span>ServiceNow</span><span>Microsoft Azure</span><span>Database workflows</span><span>API integrations</span><span>QR ticketing</span><span>Operational dashboards</span><span>SaaS product development</span><span>System architecture</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ai-development">
+    <div class="wrap">
+      <div class="section-heading">
+        <div><div class="section-label">05 / Development workflow</div><h2>AI-assisted.<br>Developer-directed.</h2></div>
+        <p>I use AI tools as part of my development workflow to accelerate implementation, explore solutions, troubleshoot issues, and improve development efficiency.</p>
+      </div>
+      <div class="ai-panel">
+        <div><h3>AI is part of my toolkit—not a substitute for ownership.</h3><p class="ai-copy">I remain responsible for system design decisions, requirements, implementation direction, testing, troubleshooting, and the resulting products.</p></div>
+        <div class="ai-tools"><span>ChatGPT</span><span>OpenAI Codex</span><span>Claude</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <div class="wrap">
+      <div class="section-heading"><div><div class="section-label">06 / Education</div><h2>Academic foundation.</h2></div></div>
+      <div class="education-card"><div><strong>Bachelor of Science in Information Technology</strong><p>Pamantasan ng Lungsod ng Valenzuela</p></div><span class="education-mark">BSIT</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact-panel">
+        <div><div class="section-label">07 / Let's connect</div><h2>Have a system to improve<br>or an idea to build?</h2><p>I'm open to opportunities focused on business systems support, automation, and practical digital solutions.</p></div>
+        <div class="contact-actions"><a class="button" href="mailto:somozajoreljr@gmail.com">Contact me by email</a><a class="contact-email" href="mailto:somozajoreljr@gmail.com">somozajoreljr@gmail.com</a></div>
+      </div>
+      <div class="social-links"><a href="https://www.linkedin.com/in/jorel-jr-somoza-a982463a8/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://www.facebook.com/jrxsmz" target="_blank" rel="noopener noreferrer">Facebook ↗</a></div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap foot"><strong>Jorel Somoza</strong><span>Virtual Assistant | Business Systems & Automation</span><span>© <span id="year"></span> Jorel Somoza</span></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
+<footer><div class="wrap footer-row"><strong>Jorel Somoza</strong><span>Virtual Assistant | Business Systems & Automation</span><span>© <span id="year"></span> Jorel Somoza</span></div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
