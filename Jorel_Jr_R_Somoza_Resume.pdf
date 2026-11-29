@@ -1,93 +1,130 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 6 0 R >> >> /Contents 7 0 R >>
 endobj
 4 0 obj
-<<
-/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 6 0 R >> >> /Contents 8 0 R >>
 endobj
 6 0 obj
-<<
-/PageMode /UseNone /Pages 8 0 R /Type /Catalog
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 7 0 obj
-<<
-/Author (Jorel Jr R. Somoza) /CreationDate (D:20261129165256+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261129165256+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Jorel Jr R. Somoza Resume) /Trapped /False
->>
+<< /Length 4676 >>
+stream
+0.075 0.145 0.22 rg 0 690 595 152 re f
+1 1 1 rg BT /F2 23 Tf 1 0 0 1 48 790 Tm (JOREL JR R. SOMOZA) Tj ET
+0.72 0.84 0.94 rg BT /F2 10 Tf 1 0 0 1 48 766 Tm (VIRTUAL ASSISTANT  |  BUSINESS SYSTEMS & AUTOMATION) Tj ET
+1 1 1 rg BT /F1 8.5 Tf 1 0 0 1 48 741 Tm (somozajoreljr@gmail.com  |  linkedin.com/in/jorel-jr-somoza-a982463a8) Tj ET
+1 1 1 rg BT /F1 8.5 Tf 1 0 0 1 48 725 Tm (Portfolio: web2table.github.io/joreljrsomoza-resume) Tj ET
+0.075 0.145 0.22 rg BT /F2 11 Tf 1 0 0 1 48 670 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.24 0.45 0.62 RG 1.1 w 48 664 m 547 664 l S
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 645 Tm (Systems-focused Virtual Assistant and technology professional with experience) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 632 Tm (in business systems support, workflow improvement, SaaS product development,) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 619 Tm (and enterprise network operations. Founder and developer of a restaurant) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 606 Tm (self-ordering platform, building operational tools, support workflows,) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 593 Tm (dashboards, and event ticketing systems.) Tj ET
+0.075 0.145 0.22 rg BT /F2 11 Tf 1 0 0 1 48 573 Tm (CORE SKILLS) Tj ET
+0.24 0.45 0.62 RG 1.1 w 48 567 m 547 567 l S
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 548 Tm (Business Systems Support  |  Business Operations Systems  |  Workflow Automation) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 535 Tm (Process Improvement  |  Systems Administration  |  Technical Troubleshooting) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 522 Tm (SaaS Product Development  |  System Architecture  |  API Integrations) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 509 Tm (Database Workflows  |  Operational Dashboards  |  Network Operations) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 496 Tm (Cloud Platforms  |  Event Management  |  Online Booking  |  QR Ticketing) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 483 Tm (Payment Integrations) Tj ET
+0.075 0.145 0.22 rg BT /F2 11 Tf 1 0 0 1 48 463 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.24 0.45 0.62 RG 1.1 w 48 457 m 547 457 l S
+0.12 0.19 0.26 rg BT /F2 9.5 Tf 1 0 0 1 48 438 Tm (NETWORK ENGINEER - PROJECT ASSIGNMENT) Tj ET
+0.12 0.19 0.26 rg BT /F2 8.4 Tf 1 0 0 1 48 425 Tm (Accenture Inc.  |  2025-Present) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 410 Tm (Monitor, troubleshoot, configure, and support enterprise network and cloud) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 397 Tm (platforms, including technical changes, deployments, and incident resolution.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 56 384 Tm (- Monitor and troubleshoot enterprise technology platforms.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 56 371 Tm (- Perform configurations, changes, and deployments.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 56 358 Tm (- Investigate and resolve technical incidents.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 56 345 Tm (- Work across networking, secure access, cloud, service management, and) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 56 332 Tm (  monitoring environments.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.2 Tf 1 0 0 1 48 319 Tm (Technology: Versa SD-WAN, F5 BIG-IP, Ivanti Secure, Microsoft Azure,) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.2 Tf 1 0 0 1 48 306 Tm (ServiceNow, Extreme Networks AP, and SolarWinds.) Tj ET
+0.12 0.19 0.26 rg BT /F2 9.5 Tf 1 0 0 1 48 286 Tm (FOUNDER, CEO & DEVELOPER) Tj ET
+0.12 0.19 0.26 rg BT /F2 8.4 Tf 1 0 0 1 48 273 Tm (Web2Table  |  Founder-led SaaS product) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 258 Tm (Founded and developed a restaurant self-ordering platform SaaS.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 56 245 Tm (- Lead product direction, system architecture, and hands-on development.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 56 232 Tm (- Build digital menus, customer ordering, branch operations, delivery) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 56 219 Tm (  workflows, and payment integrations.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 56 206 Tm (- Developed customer support ticketing to manage and track requests.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 56 193 Tm (- Built a system administrator dashboard for platform operations.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 56 180 Tm (- Improve usability and connect tools supporting restaurant operations.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.2 Tf 1 0 0 1 48 167 Tm (Live platform: web2table.web2table.io) Tj ET
+0.40 0.47 0.54 rg BT /F1 7 Tf 1 0 0 1 48 24 Tm (Jorel Jr R. Somoza) Tj ET
+0.40 0.47 0.54 rg BT /F1 7 Tf 1 0 0 1 505 24 Tm () Tj ET
+endstream
 endobj
 8 0 obj
-<<
-/Count 2 /Kids [ 4 0 R 5 0 R ] /Type /Pages
->>
-endobj
-9 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2930
->>
+<< /Length 4029 >>
 stream
-Gau0E>B?:T&q9SYkbhA9;[<aB!qLH;KtTIW"gEE\Q'W($acdi:$cn@;o&I2l\-OH_(2r8+<J6cE?bYt-HI/=Gs"sP$]E(!Qi9X>D9o!Bcg-?ZD1^5Toq=@"^LUo>s6+%`FD`FCN\iF^P\2m3t1fW5:FUO-O5)@SqQig&'BU5oQQU#dnm;Ju$35DM:=,hd[f)b%r_nM,F[VhH:A8<o,X$gb6d<0SF=dfNA##;@I7ME;W+Aa6B)u^ZL%AM/[rE&@?>!6g/Wbq"?o@8C.hFp%^DZEsVh$;H=3S(0i[>)8-ohiAH,L"P*@q_NMk0P.fT^%9,CW#U/mXl[C3P3f2=J;s:$B7ibB7W!rlTbe?S':kNT,mq%nH6+?r3J`piXehq8fX]#`DNXI%h*ib%Lc9[n9:gh#F#cpDuCfiEQ@!lTcZbl1dV;7hh;!Y$UY1aL64D$iBQ8W7'h^hq6Oc?nT:gKSLtChXJ:=uiMK3,jO/sYKjR&Ws''CI9@T>I:rG(]^X/gL^4Sg;YuD.%Z1L`8mX<B,jl.>$CjduoLtt@9D0R>Bk<(7q4CS..4OSpiO@;Ld2(S*=$^L7g8u#"qN97_]m35lO&b"ffrO1[-Gf2&_-\o>f_c?'-JUqC4VWimG7:[H!IqY=dJGKn9RShcdQsCoO&5EKoN4XocI/IUZ$uJ^]p&`mSJj2gsYL:bD<,KC`<k;YY/TpT!g'FJros<13!m4K>BrWJe%%m*BDXuYAa1IioiKe&oN[3QF3Qhen(-p:o'K!O"H,A0/Yg)s#iZM$:eg&$8kgqE2(enKI/;;%qB.6T+]\FCqh0+]Q;rEdN?WIJ_XGqJI2RqEBh9Zj+6UF,Eq/R8fYbVddiS/B@#_3FBgL`"7OO?J^"<:2`"j2t.E63=gP%J`L[2/f%.j0A`/]]P39q$-ER]Lft_Z_Ss__rYT#MDQq[CO=@nfCT]C+XT[=c0c7RAbJKH'0\.Ah3W\:TO,(eASU<amU%9ABS4md0P78U1"EFJ"_SK[PF-%!FC2PmJgP0pB>/O#iGO>ES0AX;`3DAettH(c""We]LH=`D[7l^@-+>BAds9Z=l8/?nfG;&FK6D$\+>R!@Yqii/AA5e2/[Q')jXs_AG*6!KFNhO/5aE2Qs]H3cDARrQ$Ap&GTZ>ChWtVf(>gp,]OI4)I-](+n1b@&[F!f=6niD?]ZJ?p[IdpIf#$^N!?r"IWrQo!rs^Rn^0AIeM?WOiP9?EXPcSYS56MNTTLGoC-S`u<hNmT%+_;R<gZM("e_^>h?Jp1Z$a50k]%ntT7u+Ka]Y5<K[>I_[=AQWoDAKkiDgI,E`s^ghNr,U.fA8qAM:'jqi_?0X.efS*_Lo5]J5@PEkY%W)3(EWMFS]^Q+s?NlDPCOV3@<Pt0FeIHYcN"Okna$7o:86g5N+%AGc!aR$91`-4C,3L8m58Z3`Wpk<Q&i-A"g%5R(HK>-TbH2MC,'-//2lg.h2?AFIR4e&7r9dX4U;Q%U+K43tW5K1-G+mFnd_32H8pq>1o5@#;$1YT/=`SVk*rhegX7<b<To3ZqGgaJM(CBS/1QRY1Rfa#r*>OQ5N/+>Yp^a`r',\`AUMA,B<\S!BCBhPCcEKV#)6I$Tg4$3_??\e)YKp]p"851QJ<6$314>!]c6/<0LDu4f+)BnMY`%aG)TI8LQ1*.8_D.K;K/1j(VRJ(lm-U1G8t.?9,]OE_uqqGOkBl8P\61AiYE]e@Te"$='$=mU,Yb\H;a4Z9nhie67D0',KQ-!o1QOMm-0.ar_Af^(qUO?5M!/bOT^l(\35iG77&R(B`=d+Tk]HX`]uLi*Z_>e'$FhFQ<T4>^/'kKh("%2kFG$ll^rR]VYCWJoHKnA0h"BX9B=bmj6Uc[(1SiJY$-f*2+dFU+DpZ#>8``<M"=>n8`_LlEI'E>Go!@i(Xed12NC6W1,)M1gnHuOhp"6G3dM^#[JR)1o^LEnNWm]\aR(2L6A9]9%At&BbA]Ie=5U!eY%'46*jd,rjY"ZMr"kCPR&^Z5[QAi60WR[%^#Gd!XnXBI,AZ^Yud\,H_B%j]71JDDbH7O3I=P>];XL,]NH*o2&IZ)[\)H$Pldss`idHJM8(m21]$8EOl&SNh<D[WJJUL$:mi5Gq`[VsZgM+pDmB2^E_<Al.lEN]3PHk4ZB*VgofrcDOGCOf*@Q9S]k"aF/6KcHVikk^)5=c=-kTN=RgA09SeNb`2(@g5\fmd68g(^pfJ..jo0Sl$?RG35)"/U15W`"2(j]\.MnDpC+Eb3Pcjf:m4$d0P(UrofG(Oqp\K8<EA$9\L"##VgRm:59UXkdF=b&'=T3ahI\fK;O*;d5TQs1=&)XJ2b7>Uq"/a&[gEg;`eo_cT!hQ*@Qkt^D(rQ>U+TEHKFEtjG%[PWq![RC[SM_u8$79i^3gDjasA34B2ADh+[Os[ld.)f6p>Z"8)D"XSj[<EjXN63@LUGd3(RH9^Pe.!TdN*nhm5@+MFUmAMZ(l*S$+ecXC&A&U"l<\bq"p;t_jBoRo+p;lj3KYiWa2IGFApDYD@W>1t/TXtcFRfY1m/'u@^+$!oQ+.*1W<`Z*E\!_./>]T/]^3$s;,Cf$q`DHLY+%L@V$WS$5ulV4&^[C#8h&-u]ihlMnsH4%*nM\\%.1"Tihlf3V-aW'Et4Y<*!hRQ:t/8PL-bP6+Ba9+k\2V4]ld.X)ns#j]pPZerfnS9j8F2E$TG#W5J=_nGuKjB7o3"Q7gON-lL9AHOWC4Y]FEj:'beKl]#=e%8pu]7k/0r!F"s?o9gqg>1o:i`bO8"oZ/s#j3'mJaL9M_cf5Ec`\=r[I]"^@on\u["KTi6;0ukJ-^P_$ujh$?H.U$'<X`"i$O!\@)lpVa0$=&c";PWp!fH`Mtg&o/F^#FF!H<d3,3IElYO>Oj[o'&(Q@E%]I"jA]#o<(omN3pT^(m>E&3L2e!s"(:iakm`l^qp~>endstream
-endobj
-10 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1087
->>
-stream
-Gau0AgMZ%0&:Ml+bZ!I9$<O%kO,>,C9'&\t-&VhQ@:\*N<Yi(WD9'JAHqE(4]SlI"Mmfj_)39Mbc>\dl%(?/oh7Ztngm%<%Nr]nBkC?k!6CC2E?@BOSThbaA!u+4um6lIKijfXp#?M@Z%LTn2"Q9(/0i+.o\JVk:E8G(^'NYP;!-tG,F?i?V)qb@9IcT7W[NTWQ#NWb_ird81&OMR$"?:pP$,([/=Uk*<V?dO6'X..1-pL#nS&%6jm7&]8"6+^AHC>T[_\D#:!'+3VL[On=2EI'3!Z)$KVH5ABitH)F*!:p9e'3Y3!Gn7fOKGu""2^WOq@4Y-6j3Cu.Hm%2E];.(3/?Mf/C+_!"j6?p0>=0"L4kP\,7,($7d&S,E&\&1$#\ZEc\i4)RDV%0#G^c/*q.-91aFg,$U`p&1DUpcO*n87B!C6CYSa.Nlpbp9BVd6sYnr*XFV^4rQ5,\GXUa4:21>)bb$j^@O;*CY_'<%*Jn!9Y-eb,9:_Zh9L:#5$PLT,BbF6.U9LgWN0L8o,hcarffS_*pn4'[:Ul(("=.`?t#MKIZpUh7\*?4QAMGDA1`31\D=tmML'cW!hB#8(KTt%f8(lp63HZ5/XY-WrgfpXgVleH6a-@JaS/_RE$Lac8sK37:PU8IK+De?Rank@SA;XV*9)'i\2?7_bo%$I'^Adht<!BW=_dQ*_D8##J3gl&QVB@h-#A4;pC_JT.:k2XQ;*L2t1n<*\Ll-Kr-jSu:kol1_;e)<[7oIr$s6I_R?6apf7+VjKX>O0BgC8VXO3`3)>#OJ:hKfhbg'W\.#FjEB&hCS@&S$=iO7;EY@S'QB!=]90Go?:tSOt"NmSU8k>A6l69aId_%eJ@:6C4qU#)Jpt\m1h,(k7s=F6Md<`h7h[4qDDV9a_&n:42mNA"krK0s)_cNNHWb)LEnLYn`Z.9jA`Da\QYN]k?eMcel9!mb-%Y334[Kk_%an;.$?,%,q3@LIJ(Y0iN?>9S_`=R4S\N"^@fluHCT_mK3eG$F$((LlP&<KB,9p&ffNdZ]$r);m:ZUH!qK?tket]TO0iNDl\a4lJ&R4<n6^kDg3VZ'K<'J%GC91n~>endstream
+0.075 0.145 0.22 rg 0 690 595 152 re f
+1 1 1 rg BT /F2 23 Tf 1 0 0 1 48 790 Tm (JOREL JR R. SOMOZA) Tj ET
+0.72 0.84 0.94 rg BT /F2 10 Tf 1 0 0 1 48 766 Tm (VIRTUAL ASSISTANT  |  BUSINESS SYSTEMS & AUTOMATION) Tj ET
+1 1 1 rg BT /F1 8.5 Tf 1 0 0 1 48 741 Tm (somozajoreljr@gmail.com  |  linkedin.com/in/jorel-jr-somoza-a982463a8) Tj ET
+1 1 1 rg BT /F1 8.5 Tf 1 0 0 1 48 725 Tm (Portfolio: web2table.github.io/joreljrsomoza-resume) Tj ET
+0.075 0.145 0.22 rg BT /F2 11 Tf 1 0 0 1 48 670 Tm (SELECTED PROJECTS) Tj ET
+0.24 0.45 0.62 RG 1.1 w 48 664 m 547 664 l S
+0.12 0.19 0.26 rg BT /F2 9.5 Tf 1 0 0 1 48 645 Tm (WEB2TABLE - RESTAURANT SELF-ORDERING SAAS) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 632 Tm (Digital menus, customer orders, branch operations, delivery workflows,) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 619 Tm (payments, and restaurant operations.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.2 Tf 1 0 0 1 48 606 Tm (Technology: React 19, TypeScript, Vite 7, Supabase, MapLibre / OpenFreeMap,) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.2 Tf 1 0 0 1 48 593 Tm (Geoapify.  |  Live: web2table.web2table.io) Tj ET
+0.12 0.19 0.26 rg BT /F2 9.5 Tf 1 0 0 1 48 570 Tm (ARTIST PLAYGROUND - WEBSITE, EVENT MANAGEMENT & TICKETING) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 557 Tm (Designed and developed the website and event/ticketing system, including) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 544 Tm (production information, online booking, attendee registration, digital QR) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 531 Tm (tickets, payment integration, event management, and ticket scanning.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.2 Tf 1 0 0 1 48 518 Tm (Technology: Next.js 15, React 19, TypeScript, Supabase, Supabase SSR.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.2 Tf 1 0 0 1 48 505 Tm (Live: artplayg.com) Tj ET
+0.12 0.19 0.26 rg BT /F2 9.5 Tf 1 0 0 1 48 482 Tm (DIGITAL BUSINESS CARD - NFC-ENABLED DIGITAL IDENTITY) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 469 Tm (Responsive NFC-enabled contact sharing, clickable contact and social links,) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 456 Tm (and downloadable PNG export.) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.2 Tf 1 0 0 1 48 443 Tm (Technology: HTML5, CSS3, JavaScript, html2canvas, Google Fonts \(Manrope\),) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.2 Tf 1 0 0 1 48 430 Tm (GitHub Pages.  |  Live: angelicamaesantos.web2table.io) Tj ET
+0.075 0.145 0.22 rg BT /F2 11 Tf 1 0 0 1 48 407 Tm (TECHNICAL SKILLS & TOOLS) Tj ET
+0.24 0.45 0.62 RG 1.1 w 48 401 m 547 401 l S
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 382 Tm (React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Vite, Supabase,) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 369 Tm (Supabase SSR, MapLibre, OpenFreeMap, Geoapify, API integrations, database) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 356 Tm (workflows, Microsoft Azure, ServiceNow, Versa SD-WAN, F5 BIG-IP, Ivanti) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 343 Tm (Secure, Extreme Networks AP, SolarWinds, ChatGPT, OpenAI Codex, Claude.) Tj ET
+0.075 0.145 0.22 rg BT /F2 11 Tf 1 0 0 1 48 320 Tm (AI-ASSISTED DEVELOPMENT) Tj ET
+0.24 0.45 0.62 RG 1.1 w 48 314 m 547 314 l S
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 295 Tm (Uses AI tools to support implementation, solution exploration, troubleshooting,) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 282 Tm (and development efficiency. Retains responsibility for design decisions,) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.7 Tf 1 0 0 1 48 269 Tm (requirements, testing, troubleshooting, and delivered systems.) Tj ET
+0.075 0.145 0.22 rg BT /F2 11 Tf 1 0 0 1 48 246 Tm (EDUCATION) Tj ET
+0.24 0.45 0.62 RG 1.1 w 48 240 m 547 240 l S
+0.12 0.19 0.26 rg BT /F2 9.5 Tf 1 0 0 1 48 221 Tm (BACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY) Tj ET
+0.16 0.21 0.27 rg BT /F1 8.5 Tf 1 0 0 1 48 208 Tm (Pamantasan ng Lungsod ng Valenzuela  |  2021-2025) Tj ET
+0.40 0.47 0.54 rg BT /F1 7 Tf 1 0 0 1 48 24 Tm (Jorel Jr R. Somoza) Tj ET
+0.40 0.47 0.54 rg BT /F1 7 Tf 1 0 0 1 505 24 Tm () Tj ET
+endstream
 endobj
 xref
-0 11
+0 9
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000524 00000 n 
-0000000728 00000 n 
-0000000796 00000 n 
-0000001093 00000 n 
-0000001158 00000 n 
-0000004179 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000463 00000 n 
+0000000538 00000 n 
+0000005265 00000 n 
 trailer
-<<
-/ID 
-[<eec612f63be6b35f8ac6caebd2c3da2c><eec612f63be6b35f8ac6caebd2c3da2c>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 7 0 R
-/Root 6 0 R
-/Size 11
->>
+<< /Size 9 /Root 1 0 R >>
 startxref
-5358
+9345
 %%EOF
