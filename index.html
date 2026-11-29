@@ -52,9 +52,6 @@ img{max-width:100%}
 .profile-photo{display:block;width:100%;height:auto;max-height:none;object-fit:contain;position:relative;border-radius:9px}
 .photo-caption{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 5px 2px;color:#d9e6f4;font-size:11px;font-weight:750;letter-spacing:.09em;text-transform:uppercase}
 .photo-caption span:last-child{color:var(--blue)}
-.floating-note{position:absolute;left:-54px;bottom:50px;padding:15px 18px;background:#17283c;border:1px solid rgba(159,199,242,.24);border-radius:9px;box-shadow:var(--shadow);max-width:210px}
-.floating-note small{display:block;color:var(--blue);font-size:9px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}
-.floating-note strong{display:block;margin-top:5px;font-size:14px;line-height:1.35}
 .section{padding:88px 0;border-top:1px solid var(--line)}
 .section-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:36px}
 .section-label{color:var(--blue);font-size:10px;font-weight:850;letter-spacing:.2em;text-transform:uppercase}
@@ -110,7 +107,6 @@ footer{padding:28px 0;color:var(--dim);font-size:11px}
 .footer-row strong{color:#dce7f3;font-size:12px}
 @media(max-width:850px){
   .hero{grid-template-columns:minmax(0,1fr) minmax(260px,.8fr);gap:35px;padding:82px 0 76px}
-  .floating-note{left:-25px}
   .experience-card{gap:25px}
   .capability-layout{gap:30px}
 }
@@ -126,7 +122,6 @@ footer{padding:28px 0;color:var(--dim);font-size:11px}
   .hero h1{font-size:clamp(46px,11vw,68px)}
   .hero-copy{font-size:16px}
   .hero-visual{width:min(100%,390px);justify-self:center}
-  .floating-note{left:-12px;bottom:35px}
   .section{padding:68px 0}
   .section-heading{display:block;margin-bottom:27px}
   .section-heading>p{margin-top:15px}
@@ -149,7 +144,6 @@ footer{padding:28px 0;color:var(--dim);font-size:11px}
   .nav-links a:nth-child(3){display:none}
   .hero h1{font-size:44px}
   .photo-frame{padding:11px}
-  .floating-note{max-width:175px;padding:11px 13px}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -183,7 +177,6 @@ footer{padding:28px 0;color:var(--dim);font-size:11px}
         <img class="profile-photo" src="joreljrsomoza.png" alt="Portrait of Jorel Jr R. Somoza">
         <div class="photo-caption"><span>Jorel Jr R. Somoza</span><span>Systems-minded. Solution-focused.</span></div>
       </div>
-      <div class="floating-note"><small>Founder · CEO · Developer</small><strong>Building Web2Table and practical digital solutions.</strong></div>
     </div>
   </div>
 
