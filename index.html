@@ -94,12 +94,12 @@ img{max-width:100%}
 .education-card strong{font-size:17px;letter-spacing:-.025em}
 .education-card p{margin:5px 0 0;color:var(--muted);font-size:13px}
 .education-mark{color:var(--blue);font-size:10px;font-weight:850;letter-spacing:.15em}
-.contact-panel{display:flex;justify-content:space-between;align-items:center;gap:35px;padding:clamp(30px,5vw,55px);background:linear-gradient(115deg,#1b3551,#14263a 65%,#101c2a);border:1px solid rgba(159,199,242,.23);border-radius:20px;box-shadow:var(--shadow)}
-.contact-panel h2{font-size:clamp(34px,4.2vw,49px);line-height:1.08;letter-spacing:-.065em;margin:13px 0}
-.contact-panel p{max-width:490px;color:#c4d2e1;font-size:14px;line-height:1.85;margin:0}
-.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:15px;flex-shrink:0}
-.contact-email{font-size:12px;color:#d9e6f3;border-bottom:1px solid rgba(200,224,251,.4);padding-bottom:4px}
-.social-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:19px}
+.contact-panel{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:40px;padding:0 0 34px;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none}
+.contact-panel h2{max-width:720px;font-size:clamp(38px,5.2vw,62px);line-height:1.02;letter-spacing:-.07em;margin:16px 0 18px}
+.contact-panel p{max-width:510px;color:var(--muted);font-size:14px;line-height:1.85;margin:0}
+.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding-bottom:5px;flex-shrink:0}
+.contact-email{font-size:13px;color:#d9e6f3;border-bottom:1px solid rgba(200,224,251,.35);padding-bottom:4px}
+.social-links{display:flex;flex-wrap:wrap;gap:22px;margin-top:20px}
 .social-links a{font-size:12px;font-weight:750;color:#c6d7e9}
 .social-links a:hover{color:var(--blue)}
 footer{padding:28px 0;color:var(--dim);font-size:11px}
@@ -133,8 +133,8 @@ footer{padding:28px 0;color:var(--dim);font-size:11px}
   .ai-panel{grid-template-columns:1fr;gap:20px}
   .ai-tools{justify-content:flex-start}
   .education-card{align-items:flex-start}
-  .contact-panel{display:block;padding:30px}
-  .contact-actions{margin-top:24px}
+  .contact-panel{grid-template-columns:1fr;gap:24px;padding-bottom:28px}
+  .contact-actions{margin-top:0}
   .footer-row{display:block}
   .footer-row span{display:block;margin-top:7px}
 }
@@ -295,8 +295,8 @@ footer{padding:28px 0;color:var(--dim);font-size:11px}
   <section class="section" id="contact">
     <div class="wrap">
       <div class="contact-panel">
-        <div><div class="section-label">07 / Let's connect</div><h2>Have a system to improve<br>or an idea to build?</h2><p>I'm open to opportunities focused on business systems support, automation, and practical digital solutions.</p></div>
-        <div class="contact-actions"><a class="button" href="mailto:somozajoreljr@gmail.com">Contact me by email</a><a class="contact-email" href="mailto:somozajoreljr@gmail.com">somozajoreljr@gmail.com</a></div>
+        <div><div class="section-label">07 / LET'S CONNECT</div><h2>Let's build something<br>that works better.</h2><p>Have a business process to improve, a system to streamline, or a practical digital solution in mind? Let's talk.</p></div>
+        <div class="contact-actions"><a class="button" href="mailto:somozajoreljr@gmail.com">Get in touch <span aria-hidden="true">↗</span></a><a class="contact-email" href="mailto:somozajoreljr@gmail.com">somozajoreljr@gmail.com</a></div>
       </div>
       <div class="social-links"><a href="https://www.linkedin.com/in/jorel-jr-somoza-a982463a8/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://www.facebook.com/jrxsmz" target="_blank" rel="noopener noreferrer">Facebook ↗</a></div>
     </div>
