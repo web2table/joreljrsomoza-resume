@@ -1,0 +1,62 @@
+JOREL JR R. SOMOZA
+Virtual Assistant | Business Systems & Automation
+
+Email: somozajoreljr@gmail.com
+LinkedIn: https://www.linkedin.com/in/jorel-jr-somoza-a982463a8/
+Facebook: https://www.facebook.com/jrxsmz
+Portfolio: https://web2table.github.io/joreljrsomoza-resume/
+
+PROFESSIONAL SUMMARY
+Systems-focused Virtual Assistant and technology professional with experience in business systems support, workflow improvement, SaaS product development, and enterprise network operations. Founder and developer of a restaurant self-ordering platform, with hands-on experience building operational tools, customer support workflows, dashboards, and event ticketing systems. Combines technical troubleshooting with a practical understanding of how digital systems support day-to-day business operations.
+
+CORE SKILLS
+Business Systems Support; Business Operations Systems; Workflow Automation; Process Improvement; Systems Administration; Technical Troubleshooting; SaaS Product Development; System Architecture; API Integrations; Database Workflows; Operational Dashboards; Network Operations; Cloud Platforms; Event Management; Online Booking; QR Ticketing; Payment Integrations.
+
+PROFESSIONAL EXPERIENCE
+
+Founder, CEO & Developer | Web2Table
+Founder-led SaaS product
+Founded and developed Web2Table, a restaurant self-ordering platform SaaS designed to support digital ordering and connected operational workflows.
+- Lead product direction, system architecture, and hands-on development.
+- Build features for digital menus, customer ordering, branch operations, delivery workflows, and payment integrations.
+- Developed a customer support ticketing system to manage and track support requests.
+- Built a system administrator dashboard for overseeing and managing overall platform operations.
+- Improve platform usability and connect tools and processes that support restaurant operations.
+Live platform: https://web2table.web2table.io
+
+Network Engineer | Accenture Inc.
+Currently employed
+Monitor, troubleshoot, configure, and support enterprise network and cloud platforms, including technical changes, deployments, and incident resolution.
+- Monitor and troubleshoot enterprise technology platforms.
+- Perform configurations, changes, and deployments.
+- Investigate and resolve technical incidents.
+- Work across networking, secure access, cloud, service management, and monitoring environments.
+Technology environments: Versa SD-WAN, F5 BIG-IP, Ivanti Secure, Microsoft Azure, ServiceNow, Extreme Networks AP, and SolarWinds.
+
+SELECTED PROJECTS
+
+Web2Table | Restaurant Self-Ordering SaaS
+A SaaS platform supporting digital menus, customer orders, branch operations, delivery workflows, payments, and restaurant operations.
+Technology: React 19, TypeScript, Vite 7, Supabase, MapLibre / OpenFreeMap, Geoapify.
+https://web2table.web2table.io
+
+Artist Playground | Website, Event Management & Ticketing
+Designed and developed the website and event/ticketing system, including production information, online booking, attendee registration, digital QR tickets, payment integration, event management, and ticket scanning.
+Technology: Next.js 15, React 19, TypeScript, Supabase, Supabase SSR.
+https://artplayg.com
+
+Digital Business Card | NFC-Enabled Digital Identity
+Designed and built a responsive digital business card for NFC-enabled contact sharing, with clickable contact and social links and downloadable PNG export.
+Technology: HTML5, CSS3, JavaScript, html2canvas, Google Fonts (Manrope), GitHub Pages.
+https://angelicamaesantos.web2table.io/
+
+TECHNICAL SKILLS & TOOLS
+React; Next.js; TypeScript; JavaScript; HTML5; CSS3; Vite; Supabase; Supabase SSR; MapLibre; OpenFreeMap; Geoapify; API Integrations; Database Workflows; Microsoft Azure; ServiceNow; Versa SD-WAN; F5 BIG-IP; Ivanti Secure; Extreme Networks AP; SolarWinds; ChatGPT; OpenAI Codex; Claude.
+
+AI-ASSISTED DEVELOPMENT
+Uses AI tools to support implementation, solution exploration, troubleshooting, and development efficiency while retaining responsibility for design decisions, requirements, testing, troubleshooting, and delivered systems.
+
+EDUCATION
+Bachelor of Science in Information Technology
+Pamantasan ng Lungsod ng Valenzuela
+2021–2025
